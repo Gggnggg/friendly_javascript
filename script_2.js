@@ -86,12 +86,12 @@
 //    null == undefined
 //    null === undefined
 // 2. Подумай, какое сравнение безопаснее использовать и почему
-console.log("0" == 0)
-console.log("0" === 0)
-console.log(false == 0)
-console.log(false === 0)
-console.log(null == undefined)
-console.log(null === undefined)
+// console.log("0" == 0)
+// console.log("0" === 0)
+// console.log(false == 0)
+// console.log(false === 0)
+// console.log(null == undefined)
+// console.log(null === undefined)
 /*Я думаю, что безопаснее всего использовать строгое сравнение, чтобы наверняка избежать
 * непредвиденных ошибок. Но если выбор стоит из каких типов безопаснее сравнение, то я думаю,
 * что сравнение false и нуля, тк булевый тип можно легче интерпретировать в нули и единицы, чем, например
