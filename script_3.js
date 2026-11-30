@@ -5,11 +5,13 @@
 // 4. Иначе — alert("Меньше 10")
 
 // const num = +prompt('Укажите число')
-// const mun = num === 10
-//         ? alert('Равно 10')
-//         : (num > 10)
-//             ? alert('Больше 10')
-//             : alert('Меньше 10')
+// if (num === 10) {
+//     alert('Равно 10')
+// } else if (num > 10) {
+//     alert('Больше 10')
+// } else {
+//     alert('Меньше 10')
+// }
 
 
 
@@ -24,7 +26,7 @@
 //             break
 //         }
 //
-//     default: {
+//     case (num < 10): {
 //         alert('Меньше 10')
 //         }
 // }
@@ -43,7 +45,7 @@
 // const hasTicket = true
 // const isVip = false
 //
-// if (((age => 18) && (hasTicket === true)) || (hasTicket === true)) {
+// if ((age >= 18 && hasTicket === true) || (isVip === true)) {
 //     alert('Заходите')
 // } else {
 //     alert('Доступ запрещён')
@@ -58,15 +60,10 @@
 // 1. Используя оператор ??, выведи в alert имя пользователя,
 //    либо "Гость", если оно null или undefined
 
-// let a = null
-// let b = undefined
-// let c = "John"
+// let username = "John"
+// let guestName = "Гость"
 //
-// if (a ?? b) {
-//     alert('Гость')
-// } else {
-//     alert(c)
-// }
+// console.log(username ?? guestName)
 
 
 // ЗАДАЧА 4: Логическое отрицание !
@@ -76,10 +73,10 @@
 //    "Не допустим" или "Допустим"
 
 // const age = confirm('Вы старше 18?')
-//
+
 //  if (age === true) {
 //      console.log('Допустим')
-//  } else if (age !== true) {
+//  } else if (!age === true) {
 //      console.log('Не допустим')
 // }
 
@@ -94,38 +91,38 @@
 // 3. Если число вне диапазона — выведи "Неверный день"
 
 // const week = +prompt('Какой день недели?')
-//     switch (true) {
-//         case (week === 1):
+//     switch (week) {
+//         case (1):
 //         {
 //             alert('Понедельник')
 //             break
 //         }
-//         case (week === 2):
+//         case (2):
 //         {
 //             alert('Вторник')
 //             break
 //         }
-//         case (week === 3):
+//         case (3):
 //         {
 //             alert('Среда')
 //             break
 //         }
-//         case (week === 4):
+//         case (4):
 //         {
 //             alert('Четверг')
 //             break
 //         }
-//         case (week === 5):
+//         case (5):
 //         {
 //             alert('Пятница')
 //             break
 //         }
-//         case (week === 6):
+//         case (6):
 //         {
 //             alert('Суббота')
 //             break
 //         }
-//         case (week === 7):
+//         case (7):
 //         {
 //             alert('Воскресенье')
 //             break
@@ -145,11 +142,7 @@
 // Если температура больше 20 - выводим тепло, если меньше 20, холодно.
 
 // const temperature = prompt('Какая температура?', 15)
-//     if ((temperature >= 20) && (temperature < 40)) {
-//         alert('Тепло')
-// } else if ((temperature <= 20) && (temperature > -60)) {
-//         alert('Холодно')
-//     }
-//     else {
-//         alert('Невыносимо')
-//     }
+// temperature > 20
+//     ? alert('Тепло')
+//     : alert('Холодно')
+
