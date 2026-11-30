@@ -45,7 +45,7 @@
 // const hasTicket = true
 // const isVip = false
 //
-// if ((age >= 18 && hasTicket === true) || isVip === true) {
+// if ((age >= 18 && hasTicket === true) || isVip) {
 //     alert('Заходите')
 // } else {
 //     alert('Доступ запрещён')
@@ -74,10 +74,10 @@
 
 // const age = confirm('Вы старше 18?')
 //
-// if (age) {
-//     console.log('Допустим')
-// } else {
+// if (!age) {
 //     console.log('Не допустим')
+// } else {
+//     console.log('Допустим')
 // }
 
 
