@@ -50,9 +50,7 @@
 // 3. Все остальные — выводи в console.log
 
 // for(let i = 1; i <= 15; i++) {
-//     if (i === 5) {
-//         continue
-//     } else if (i === 10) {
+//     if ((i === 5) || (i === 10)) {
 //         continue
 //     }
 //     console.log(i)
@@ -68,14 +66,11 @@
 
 // for (let i = 1; i === 1; i++) {
 //     console.log(i)
-//     for (let f = (i + 1); f === 2; f++) {
-//         console.log(i, f)
-//         for (let j = (f + 1); j === 3; j++) {
-//             console.log(i, f, j)
-//             for (let k = (j + 1); k === 4; k++) {
-//                 console.log(i, f, j, k)
-//             }
+//     for (let j = i; j <= 4; j++) {
+//         if (j === 1) {
+//             continue
 //         }
+//         console.log(i, j)
 //     }
 // }
 
@@ -94,7 +89,8 @@
 //     n++
 //     if (n % 4 === 0) {
 //         continue
-//     } else if (n === 19) {
+//     }
+//     if (n === 19) {
 //         break
 //     }
 //     console.log(n)
