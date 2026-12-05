@@ -64,13 +64,19 @@
 //    1 2 3 4
 // 2. Используй строки или любой другой простой способ
 
-// for (let i = 1; i === 1; i++) {
-//     console.log(i)
-//     for (let j = i; j <= 4; j++) {
-//         if (j === 1) {
-//             continue
-//         }
-//         console.log(i, j)
+
+// for (let i = 1; i < 5; i++) {
+//     if (i === 1) {
+//         console.log(i)
+//     }
+//     if (i === 2) {
+//         console.log(1, i)
+//     }
+//     if (i === 3) {
+//         console.log(1, 2, i)
+//     }
+//     if (i === 4) {
+//         console.log(1, 2, 3, i)
 //     }
 // }
 
