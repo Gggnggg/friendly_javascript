@@ -64,20 +64,15 @@
 //    1 2 3 4
 // 2. Используй строки или любой другой простой способ
 
-
-// for (let i = 1; i < 5; i++) {
-//     if (i === 1) {
-//         console.log(i)
+// const count = 5
+//
+// for (let i = 1; i !== count; i++)
+// {
+//     let result = ""
+//     for (let j = 1; j <= i; j++) {
+//         result = result + j
 //     }
-//     if (i === 2) {
-//         console.log(1, i)
-//     }
-//     if (i === 3) {
-//         console.log(1, 2, i)
-//     }
-//     if (i === 4) {
-//         console.log(1, 2, 3, i)
-//     }
+//     console.log(result)
 // }
 
 
