@@ -3,10 +3,7 @@
 // 2. Если имя не передано — используй значение по умолчанию "Гость"
 // 3. Вызови функцию 3 раза с разными аргументами
 
-// function sayHello(name) {
-//     if (name === undefined) {
-//         return(`Привет, гость!`)
-//     }
+// function sayHello(name = "Гость") {
 //     if (typeof name !== `string`) {
 //         return (`Такого имени не может быть`)
 //     }
@@ -28,8 +25,7 @@
 //
 // console.log(sumFunc(2, 5))
 //
-// function multiply(a, b) {
-//     b = 12
+// function multiply(a, b = 3) {
 //     return a + b
 // }
 //
@@ -49,7 +45,7 @@
 //     console.log(outside)
 // }
 //
-// console.log(testScope())
+// console.log(outside)
 // console.log(inside)
 
 /*Переменная inside не может быть вызвана, так как находится внутри функции и, соответственно,
@@ -122,7 +118,17 @@
 // 2. Внутренняя функция должна увеличивать счётчик и выводить его
 // 3. Создай два независимых счётчика и протестируй
 
-
+//Я попробовала что-то написать, но это неправильно, как я понимаю:
+// function createCounter() {
+//     return evolveNum()
+//     function evolveNum(num)  {
+//         for (let num = 1; num <= 10; num++)
+//             console.log(num)
+//     }
+// }
+//
+// createCounter()
+//----------
 // function createCounter() {
 //     console.log(evolveNum())
 //     function evolveNum(i) {
@@ -150,6 +156,18 @@
 //    прибавляющую к числу значение n
 // 2. Например: const add5 = makeAdder(5); add5(10) → 15
 
+// Я пытаюсь сделать как ты сказал, но конечное значение почему-то undefined
+// function makeAdder(n) {
+//     return addFunc(n)
+//     function addFunc(n) {
+//         n++
+//     }
+// }
+//
+// const add5 = makeAdder(5)
+//
+// console.log(add5)
+
 
 // function makeAdder(n) {
 //     console.log(add())
@@ -166,28 +184,15 @@
 // 2. Вызови её для нескольких значений
 // P.S. Формулу факториала можно подгуглить, только формулу, без решения в коде
 
-//Я НЕ ЗНАЮ КАК ЭТО РЕШИИИТЬ
-
-// function solve(m) {
-//     for (let n = --m; n > 0; m--)
-//         console.log(n)
+// function factorial (n) {
+//     if (n === 0) {
+//         return
+//     }
+//     n = n - 1
+//     factorial(n * (n - 1))
 // }
 //
-// console.log(solve(5))
-
-// function factorial(a) {
-//     console.log(solve())
-//     function solve() {
-//         for (let n = a; a < 0; a--) {
-//             console.log(a)
-//         }
-//     }
-//     if (a < 0) {
-//         return a * n;
-//     }
-// }
-//
-// factorial(5)
+// factorial(4)
 
 // ЗАДАЧА 12: Рекурсия — вывод чисел от N до 1
 // 1. Создай функцию printDown(n), которая выводит числа: n, n-1, ..., 1
@@ -196,23 +201,13 @@
 // Я не понимаю почему у меня отображается помимо цифр undefined
 
 // function printDown(n) {
-//     console.log(n)
-//     console.log(printDown2())
-//     function printDown2(d) {
-//         d = n - 1
-//         console.log(d)
-//         console.log(printDown3())
-//         function printDown3(s) {
-//             s = d - 1
-//             console.log(s)
-//             console.log(printDown4())
-//             function printDown4(f) {
-//                 f = s - 1
-//                 console.log(f)
-//             }
-//         }
+//     if (n === 1) {
+//         console.log('Стоп')
+//         return
 //     }
+//     console.log(n)
+//     printDown(n - 1)
 // }
 //
-// printDown(4)
+// printDown(5)
 
