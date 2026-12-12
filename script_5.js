@@ -118,81 +118,46 @@
 // 2. Внутренняя функция должна увеличивать счётчик и выводить его
 // 3. Создай два независимых счётчика и протестируй
 
-//Я попробовала что-то написать, но это неправильно, как я понимаю:
-// function createCounter() {
-//     return evolveNum()
-//     function evolveNum(num)  {
-//         for (let num = 1; num <= 10; num++)
-//             console.log(num)
+// function createCounter(n = 0) {
+//     function toSum() {
+//         return n++
 //     }
+//     return toSum
 // }
 //
-// createCounter()
-//----------
-// function createCounter() {
-//     console.log(evolveNum())
-//     function evolveNum(i) {
-//         for (let i = 1; i < 11; i++)
-//             console.log(i)
-//     }
-// }
-//
-// createCounter(1)
-//
-// function createCounter2() {
-//     console.log (evolveNum2())
-//     function evolveNum2(g) {
-//         for (let g = 20; g > 1; g--) {
-//             console.log(g)
-//         }
-//     }
-// }
-//
-// createCounter2()
-
+// const plus = createCounter()
+// console.log(plus())
+// console.log(plus())
+// console.log(plus())
 
 // ЗАДАЧА 10: Замыкание — параметризация
 // 1. Создай функцию makeAdder(n), которая возвращает функцию,
 //    прибавляющую к числу значение n
 // 2. Например: const add5 = makeAdder(5); add5(10) → 15
 
-// Я пытаюсь сделать как ты сказал, но конечное значение почему-то undefined
 // function makeAdder(n) {
-//     return addFunc(n)
-//     function addFunc(n) {
-//         n++
+//     function sumNum(z) {
+//         return z + n
 //     }
+//     return sumNum
 // }
 //
 // const add5 = makeAdder(5)
-//
-// console.log(add5)
-
-
-// function makeAdder(n) {
-//     console.log(add())
-//     function add(g) {
-//         g = 10
-//         return g + n
-//     }
-// }
-//
-// makeAdder(5)
+// console.log(add5(10))
 
 // ЗАДАЧА 11: Рекурсия — факториал
 // 1. Создай функцию factorial(n), которая считает факториал рекурсивно
 // 2. Вызови её для нескольких значений
 // P.S. Формулу факториала можно подгуглить, только формулу, без решения в коде
 
-// function factorial (n) {
-//     if (n === 0) {
-//         return
+// const factorial = (n) => {
+//     if (n === 1) {
+//         return 1;
 //     }
-//     n = n - 1
-//     factorial(n * (n - 1))
+//     return n * factorial(n - 1)
 // }
 //
-// factorial(4)
+// console.log(factorial(4))
 
 // ЗАДАЧА 12: Рекурсия — вывод чисел от N до 1
 // 1. Создай функцию printDown(n), которая выводит числа: n, n-1, ..., 1
@@ -202,6 +167,7 @@
 
 // function printDown(n) {
 //     if (n === 1) {
+//         console.log(n);
 //         console.log('Стоп')
 //         return
 //     }
