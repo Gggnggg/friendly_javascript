@@ -3,10 +3,7 @@
 // 2. Если имя не передано — используй значение по умолчанию "Гость"
 // 3. Вызови функцию 3 раза с разными аргументами
 
-// function sayHello(name) {
-//     if (name === undefined) {
-//         return(`Привет, гость!`)
-//     }
+// function sayHello(name = "Гость") {
 //     if (typeof name !== `string`) {
 //         return (`Такого имени не может быть`)
 //     }
@@ -28,8 +25,7 @@
 //
 // console.log(sumFunc(2, 5))
 //
-// function multiply(a, b) {
-//     b = 12
+// function multiply(a, b = 3) {
 //     return a + b
 // }
 //
@@ -49,7 +45,7 @@
 //     console.log(outside)
 // }
 //
-// console.log(testScope())
+// console.log(outside)
 // console.log(inside)
 
 /*Переменная inside не может быть вызвана, так как находится внутри функции и, соответственно,
@@ -122,72 +118,45 @@
 // 2. Внутренняя функция должна увеличивать счётчик и выводить его
 // 3. Создай два независимых счётчика и протестируй
 
-
-// function createCounter() {
-//     console.log(evolveNum())
-//     function evolveNum(i) {
-//         for (let i = 1; i < 11; i++)
-//             console.log(i)
+// function createCounter(n = 0) {
+//     function toSum() {
+//         return n++
 //     }
+//     return toSum
 // }
 //
-// createCounter(1)
-//
-// function createCounter2() {
-//     console.log (evolveNum2())
-//     function evolveNum2(g) {
-//         for (let g = 20; g > 1; g--) {
-//             console.log(g)
-//         }
-//     }
-// }
-//
-// createCounter2()
-
+// const plus = createCounter()
+// console.log(plus())
+// console.log(plus())
+// console.log(plus())
 
 // ЗАДАЧА 10: Замыкание — параметризация
 // 1. Создай функцию makeAdder(n), которая возвращает функцию,
 //    прибавляющую к числу значение n
 // 2. Например: const add5 = makeAdder(5); add5(10) → 15
 
-
-// function makeAdder(n) {
-//     console.log(add())
-//     function add(g) {
-//         g = 10
-//         return g + n
+// const makeAdder = (n) => {
+//     return (z) => {
+//         return z + n
 //     }
 // }
-//
-// makeAdder(5)
+
+// const add5 = makeAdder(5)
+// console.log(add5(10))
 
 // ЗАДАЧА 11: Рекурсия — факториал
 // 1. Создай функцию factorial(n), которая считает факториал рекурсивно
 // 2. Вызови её для нескольких значений
 // P.S. Формулу факториала можно подгуглить, только формулу, без решения в коде
 
-//Я НЕ ЗНАЮ КАК ЭТО РЕШИИИТЬ
-
-// function solve(m) {
-//     for (let n = --m; n > 0; m--)
-//         console.log(n)
+// const factorial = (n) => {
+//     if (n === 1) {
+//         return 1;
+//     }
+//     return n * factorial(n - 1)
 // }
 //
-// console.log(solve(5))
-
-// function factorial(a) {
-//     console.log(solve())
-//     function solve() {
-//         for (let n = a; a < 0; a--) {
-//             console.log(a)
-//         }
-//     }
-//     if (a < 0) {
-//         return a * n;
-//     }
-// }
-//
-// factorial(5)
+// console.log(factorial(4))
 
 // ЗАДАЧА 12: Рекурсия — вывод чисел от N до 1
 // 1. Создай функцию printDown(n), которая выводит числа: n, n-1, ..., 1
@@ -196,23 +165,14 @@
 // Я не понимаю почему у меня отображается помимо цифр undefined
 
 // function printDown(n) {
-//     console.log(n)
-//     console.log(printDown2())
-//     function printDown2(d) {
-//         d = n - 1
-//         console.log(d)
-//         console.log(printDown3())
-//         function printDown3(s) {
-//             s = d - 1
-//             console.log(s)
-//             console.log(printDown4())
-//             function printDown4(f) {
-//                 f = s - 1
-//                 console.log(f)
-//             }
-//         }
+//     if (n === 1) {
+//         console.log(n);
+//         console.log('Стоп')
+//         return
 //     }
+//     console.log(n)
+//     printDown(n - 1)
 // }
 //
-// printDown(4)
+// printDown(5)
 
