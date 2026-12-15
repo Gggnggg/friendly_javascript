@@ -135,13 +135,12 @@
 //    прибавляющую к числу значение n
 // 2. Например: const add5 = makeAdder(5); add5(10) → 15
 
-// function makeAdder(n) {
-//     function sumNum(z) {
+// const makeAdder = (n) => {
+//     return (z) => {
 //         return z + n
 //     }
-//     return sumNum
 // }
-//
+
 // const add5 = makeAdder(5)
 // console.log(add5(10))
 
